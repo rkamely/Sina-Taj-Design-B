@@ -1,7 +1,10 @@
 import Image, {getImageProps} from "next/image";
 
 export function Wordmark() {
-  return <a className="wordmark" href="#top" aria-label="Alder and Vale home"><span>ALDER <i>&amp;</i> VALE</span><small>REAL ESTATE</small></a>;
+  return <a className="wordmark" href="#top" aria-label="Sina Tajbaksh, Alder and Vale home">
+    <Image className="brand-mark" src="/sina-tajbaksh-mark.png" alt="" width={38} height={38} unoptimized />
+    <span>ALDER <i>&amp;</i> VALE</span><small>SINA TAJBAKSH</small>
+  </a>;
 }
 
 export function Photo({image, alt, sizes}: {image:string; alt:string; sizes:string}) {

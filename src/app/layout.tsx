@@ -6,6 +6,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Sina Tajbaksh | Alder & Vale · Concept B",
+  icons: { icon: "/sina-tajbaksh-mark.png" },
   description: "Distinctive Canadian residences and a considered approach to buying and selling.",
 };
 

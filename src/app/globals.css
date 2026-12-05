@@ -263,6 +263,9 @@ h2 em,.hero h1 em{font-family:var(--serif);font-weight:500;letter-spacing:-.055e
 h2 em{color:var(--blue)}
 h3{font-size:clamp(1.45rem,2.4vw,2.5rem);line-height:1.04}
 .wordmark>span{font-size:1.2rem;letter-spacing:.13em}
+.wordmark{display:grid;grid-template-columns:38px auto;column-gap:9px;justify-items:start}
+.wordmark .brand-mark{grid-row:span 2;background:#101d31;border:1px solid #57749a;border-radius:4px;padding:7px;object-fit:contain}
+.wordmark small{margin-top:3px}
 .desktop-nav a:hover,.text-link:hover,.footer a:hover{color:#4d80c6}
 .surface{background:#edf1f5}
 .hero{min-height: min(940px,100svh);align-items:end;background:#152338}
