@@ -5,7 +5,7 @@ import "@fontsource/cormorant-garamond/latin-500-italic.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Alder & Vale | Canadian Luxury Real Estate",
+  title: "Sina Tajbaksh | Alder & Vale · Concept B",
   description: "Distinctive Canadian residences and a considered approach to buying and selling.",
 };
 
