@@ -58,7 +58,7 @@ export function Header() {
     <dialog ref={dialog} className="menu-dialog" aria-label="Site menu" onCancel={(event)=>{event.preventDefault();close();}} data-lenis-prevent>
       <AnimatePresence>
         {open && <motion.div className="menu-panel" initial={{opacity:0,y:reduce?0:-14}} animate={{opacity:1,y:0}} exit={{opacity:0,y:reduce?0:-12}} transition={{duration:reduce?0:0.23}}>
-          <div className="menu-top"><span className="eyebrow">Alder &amp; Vale</span><button ref={closeButton} className="icon-btn" type="button" aria-label="Close menu" onClick={()=>close()}><X/></button></div>
+          <div className="menu-top"><span className="eyebrow">Sina Tajbaksh</span><button ref={closeButton} className="icon-btn" type="button" aria-label="Close menu" onClick={()=>close()}><X/></button></div>
           <nav aria-label="All sections">{navigation.map(([label,href])=><a key={label} href={href} onClick={close}>{label}</a>)}</nav>
         </motion.div>}
       </AnimatePresence>

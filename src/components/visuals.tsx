@@ -1,9 +1,9 @@
 import Image, {getImageProps} from "next/image";
 
 export function Wordmark() {
-  return <a className="wordmark" href="#top" aria-label="Sina Tajbaksh, Alder and Vale home">
+  return <a className="wordmark" href="#top" aria-label="Sina Tajbaksh home">
     <Image className="brand-mark" src="/sina-tajbaksh-mark.png" alt="" width={38} height={38} unoptimized />
-    <span>ALDER <i>&amp;</i> VALE</span><small>SINA TAJBAKSH</small>
+    <span>SINA TAJBAKSH</span><small>REAL ESTATE</small>
   </a>;
 }
 

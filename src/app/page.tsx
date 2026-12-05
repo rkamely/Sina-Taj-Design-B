@@ -12,7 +12,7 @@ function Hero() {
       <p className="eyebrow hero-label">Canadian luxury real estate</p>
       <h1 id="hero-title"><span>A better place</span>{" "}<span>to <em>belong.</em></span></h1>
       <p className="hero-summary">Find exceptional Canadian homes, from Toronto’s ravines to the Pacific coast.</p>
-      <div className="actions"><a className="button light" href="#properties">Find a home</a><a className="button outline" href="#about">Meet Alder &amp; Vale</a></div>
+      <div className="actions"><a className="button light" href="#properties">Find a home</a><a className="button outline" href="#about">Meet Sina Tajbaksh</a></div>
     </div>
     <div className="hero-base wrap"><a href="#about"><span />Scroll to explore</a><p>Ontario &nbsp; / &nbsp; British Columbia</p></div>
   </section>;
@@ -21,7 +21,7 @@ function Hero() {
 function Introduction() {
   return <section className="introduction wrap" id="about">
     <div className="intro-copy">
-      <SectionHeading label="The Alder & Vale approach">A home should feel <em>entirely your own.</em></SectionHeading>
+      <SectionHeading label="Our approach">A home should feel <em>entirely your own.</em></SectionHeading>
       <p data-reveal>We represent distinctive Canadian homes and the people drawn to them. We pay attention to how a house sits on its land, how light moves through its rooms and what it feels like to live there.</p>
       <a className="text-link" href="#services">How we work</a>
     </div>
@@ -85,7 +85,7 @@ function Editorial() {
 
 function Contact() {
   return <section id="contact" className="contact"><div className="wrap">
-    <SectionHeading label="Contact Alder & Vale">Your Next Chapter <em>Begins Here.</em></SectionHeading>
+    <SectionHeading label="Contact Sina Tajbaksh">Your Next Chapter <em>Begins Here.</em></SectionHeading>
     <p>Tell us what you’re looking for, where you’d like to live or what you’re thinking of selling.</p>
     <div className="actions"><InquiryButton/><a className="button outline" href="#properties">Explore Properties</a></div>
     <p className="demo-note">Concept prototype · Inquiries can be previewed here</p>
@@ -95,8 +95,8 @@ function Contact() {
 function Footer() {
   return <footer className="footer"><div className="wrap">
     <div className="section-rule" />
-    <div className="footer-main" data-reveal><Wordmark /><nav aria-label="Footer navigation">{navigation.filter(([label])=>["Properties","Neighbourhoods","About","Contact"].includes(label)).map(([label,href])=><a href={href} key={label}>{label}</a>)}</nav><a href="mailto:hello@alderandvale.example">hello@alderandvale.example</a></div>
-    <div className="footer-base"><span>© 2026 Alder &amp; Vale · Concept B</span><a href="#top">Back to top</a></div>
+    <div className="footer-main" data-reveal><Wordmark /><nav aria-label="Footer navigation">{navigation.filter(([label])=>["Properties","Neighbourhoods","About","Contact"].includes(label)).map(([label,href])=><a href={href} key={label}>{label}</a>)}</nav><a href="#contact">Get in touch</a></div>
+    <div className="footer-base"><span>© 2026 Sina Tajbaksh</span><a href="#top">Back to top</a></div>
   </div></footer>;
 }
 

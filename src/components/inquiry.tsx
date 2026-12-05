@@ -32,7 +32,7 @@ export function InquiryButton() {
     <dialog ref={dialog} className="inquiry-dialog" aria-labelledby="inquiry-title" data-lenis-prevent>
       <button type="button" className="icon-btn dialog-close" aria-label="Close inquiry" onClick={()=>dialog.current?.close()}><X/></button>
       <div className="dialog-copy">
-        <p className="eyebrow">Alder &amp; Vale</p>
+        <p className="eyebrow">Sina Tajbaksh</p>
         <h3 id="inquiry-title">Tell us about your plans.</h3>
         {draft ? <div className="inquiry-result" role="status">
           <p>Your inquiry draft is ready. This prototype keeps it in this tab.</p>
